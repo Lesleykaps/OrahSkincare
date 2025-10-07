@@ -1,0 +1,20 @@
+html {
+    scroll-behavior: smooth;
+  }
+body {
+    font-family: 'Poppins', sans-serif;
+  
+  }
+  .fixed-background {
+    background-image: url('assets/banner.jpg');
+    background-attachment: fixed;
+    background-position: center;
+    background-size: cover;
+    height: 55vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    scroll-behavior: smooth;
+  }
+  

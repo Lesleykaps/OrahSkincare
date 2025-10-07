@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Orah Skincare - Skincare</title>
+  <link rel="icon" type="image/x-icon" href="assets/title icon.svg">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+
+<body class="bg-white text-gray-800">
+
+  <!-- Navigation -->
+  <header class="flex justify-between items-center px-8 py-4 shadow-md relative">
+    <!-- Mobile Menu Button -->
+    <button id="mobile-menu-toggle" class="md:hidden text-pink-500 focus:outline-none" aria-label="Toggle mobile menu" aria-expanded="false">
+      ☰
+    </button>
+
+    <nav class="hidden md:flex items-center gap-6 text-sm">
+      <ul class="flex gap-6">
+        <li><a href="#" class="hover:text-[#dcc3a3]">Home</a></li>
+        <li><a href="#products" class="hover:text-[#dcc3a3]">Products</a></li>
+        <li><a href="#reviews" class="hover:text-[#dcc3a3]">Reviews</a></li>
+        <li><a href="#contact" class="hover:text-[#dcc3a3]">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="relative ml-1 font-bold text-[#001524]">Orah Skincare</div>
+
+    <div>
+      <ul class="flex gap-6">
+        <li><a href="register.html" class="hover:text-[#dcc3a3]">Account</a></li>
+        <li class="relative">
+          <a href="#" class="hover:text-pink-500">🛒</a>
+          <span id="cart-counter" class="absolute -top-2 -right-3 bg-pink-500 text-white text-xs w-5 h-5 flex items-center justify-center rounded-full">0</span>
+        </li>
+      </ul>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="hidden absolute top-full left-0 w-full bg-white shadow-md md:hidden z-50">
+      <ul class="flex flex-col items-start px-8 py-4 gap-4 text-sm">
+        <li><a href="#" class="hover:text-[#dcc3a3]">Home</a></li>
+        <li><a href="#products" class="hover:text-[#dcc3a3]">Products</a></li>
+        <li><a href="#reviews" class="hover:text-[#dcc3a3]">Reviews</a></li>
+        <li><a href="#contact" class="hover:text-[#dcc3a3]">Contact</a></li>
+        <li>
+          <button class="text-pink-500 hover:text-pink-600">
+            Cart🛒 <span id="mobile-cart-counter" class="ml-1 bg-pink-500 text-white text-xs w-5 h-5 inline-flex items-center justify-center rounded-full">0</span>
+          </button>
+        </li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="relative h-[95vh] flex items-center justify-center text-center text-white">
+    <img src="assets/banner.jpg" alt="Hero Background" class="absolute inset-0 w-full h-full object-cover z-0" />
+    <div class="relative z-10 px-4 md:px-8">
+      <h1 class="text-4xl md:text-6xl font-bold mb-4 drop-shadow-lg text-[#001524]">Glow Up Your Skin</h1>
+      <p class="text-lg md:text-xl mb-6 drop-shadow">Discover skincare products tailored for you</p>
+      <a href="#products" class="bg-[#001524] text-[#fffaef] px-6 py-3 rounded-md hover:bg-[#dcc3a3] transition transition duration-1000">Shop Now</a>
+    </div>
+  </section>
+
+  <!-- Image and Text Split Section -->
+  <section class=" flex flex-col-reverse md:flex-row items-center px-8 py-16 gap-8 md:gap-16">
+    <div class="w-full md:w-1/2 text-center md:text-left flex flex-col items-center md:items-start justify-center">
+      <h2 class="text-3xl md:text-4xl font-semibold mb-4 text-[#001524]">Potent Solution For Demanding Skin</h2>
+      <p class="mb-6 text-gray-600">Discover products tailored for mature skin and urban lifestyles, offering daily hydration and the added advantage of powerful vitamins and antioxidants.</p>
+      <a href="#newsletter" class="px-6 py-3 border border-[#001524] text-[#001524] rounded-md hover:bg-[#001524] hover:text-white transition transition duration-1000">Read More</a>
+    </div>
+    <div class="w-full md:w-1/2 h-full flex justify-center items-center">
+      <img src="assets/side.jpg" alt="Skincare Model" class="shadow-xl shadow-[#452e23] w-full h-auto max-h-full object-contain" />
+    </div>
+  </section>
+
+
+  <!-- Products Section -->
+  <section id="products" class="px-12 py-5">
+    <h2 class="text-3xl font-semibold text-center mb-10">Our Products</h2>
+    <div class="grid gap-8 grid-cols-1 sm:grid-cols-2 md:grid-cols-3 xl:grid-cols-4">
+      <div class="text-center">
+        <img src="assets/cleanser.jpg" alt="Cleanser" class="w-40 h-40 mx-auto shadow-xl shadow-[#a3502e] rounded-full" />
+        <h3 class="text-xl font-medium mb-2">Gentle Cleanser</h3>
+        <p class="mb-4 text-[#a3502e] font-semibold">$12.99</p>
+        <button class="add-to-cart bg-[#001524] text-[#fffaef] px-4 py-2 rounded hover:bg-[#dcc3a3] transition duration-1000">Add to Cart</button>
+      </div>
+      <div class="text-center">
+        <img src="assets/moisturizer.jpg" alt="Moisturizer" class="w-40 h-40 mx-auto shadow-xl shadow-[#a3502e] rounded-full" />
+        <h3 class="text-xl font-medium mb-2">Hydrating Moisturizer</h3>
+        <p class="mb-4 text-[#a3502e] font-semibold">$18.99</p>
+        <button class="add-to-cart bg-[#001524] text-[#fffaef] px-4 py-2 rounded hover:bg-[#dcc3a3] transition duration-1000">Add to Cart</button>
+      </div>
+      <div class="text-center">
+        <img src="assets/sunscreen.jpg" alt="Sunscreen" class="w-40 h-40 mx-auto shadow-xl shadow-[#a3502e] rounded-full" />
+        <h3 class="text-xl font-medium mb-2">Daily Sunscreen</h3>
+        <p class="mb-4 text-[#a3502e] font-semibold">$15.99</p>
+        <button class="add-to-cart bg-[#001524] text-[#fffaef] px-4 py-2 rounded hover:bg-[#dcc3a3] transition duration-1000">Add to Cart</button>
+      </div>
+      <div class="text-center">
+        <img src="assets/cleanser.jpg" alt="Cleanser" class="w-40 h-40 mx-auto shadow-xl shadow-[#a3502e] rounded-full" />
+        <h3 class="text-xl font-medium mb-2">Gentle Cleanser</h3>
+        <p class="mb-4 text-[#a3502e] font-semibold">$12.99</p>
+        <button class="add-to-cart bg-[#001524] text-[#fffaef] px-4 py-2 rounded hover:bg-[#dcc3a3] transition duration-1000">Add to Cart</button>
+      </div>
+    </div>
+    <div class="w-full flex justify-center mt-8">
+      <a href="/products.html" class="border border-[#001524] text-[#001524] px-2 py-2 rounded hover:bg-[#001524] hover:text-white transition duration-1000">
+        View All Products
+      </a>
+    </div>
+  </section>
+
+  <!-- Quote Section -->
+<section class="h-[410px] bg-[#e6dcdb] flex items-center justify-center px-8">
+    <div class="text-center max-w-2xl">
+      <p class="text-2xl md:text-3xl font-semibold text-gray-700 italic">"Beautiful skin requires commitment, not a miracle."</p>
+      <p class="mt-4 text-gray-500">— Erno Laszlo</p>
+    </div>
+  </section>
+  
+  <!-- Instagram Gallery Section -->
+<section class="h-[850px] bg-white px-8 py-12 flex flex-col items-center justify-between">
+    <!-- Title -->
+    <h2 class="text-3xl font-semibold text-center mb-6">Follow Us on Instagram</h2>
+  
+    <!-- Image Grid -->
+    <div class="grid grid-cols-2 gap-6">
+      <!-- Image 1 -->
+      <div class="relative group overflow-hidden rounded-lg shadow-md">
+        <img src="assets/insta1.jpg" alt="Instagram Image 1" class="w-64 h-64 object-cover" />
+        <div class="absolute bottom-2 right-2 bg-white p-1 rounded-full shadow">
+          <img src="assets/instagram-svg.svg" alt="Instagram" class="w-6 h-6" />
+        </div>
+      </div>
+  
+      <!-- Image 2 -->
+      <div class="relative group overflow-hidden rounded-lg shadow-md">
+        <img src="assets/insta2.jpg" alt="Instagram Image 2" class="w-64 h-64 object-cover" />
+        <div class="absolute bottom-2 right-2 bg-white p-1 rounded-full shadow">
+          <img src="assets/instagram-svg.svg" alt="Instagram" class="w-6 h-6" />
+        </div>
+      </div>
+  
+      <!-- Image 3 -->
+      <div class="relative group overflow-hidden rounded-lg shadow-md">
+        <img src="assets/insta3.jpg" alt="Instagram Image 3" class="w-64 h-64 object-cover" />
+        <div class="absolute bottom-2 right-2 bg-white p-1 rounded-full shadow">
+          <img src="assets/instagram-svg.svg" alt="Instagram" class="w-6 h-6" />
+        </div>
+      </div>
+  
+      <!-- Image 4 -->
+      <div class="relative group overflow-hidden rounded-lg shadow-md">
+        <img src="assets/insta4.jpg" alt="Instagram Image 4" class="w-64 h-64 object-cover" />
+        <div class="absolute bottom-2 right-2 bg-white p-1 rounded-full shadow">
+          <img src="assets/instagram-svg.svg" alt="Instagram" class="w-6 h-6" />
+        </div>
+      </div>
+    </div>
+  
+    <!-- Button -->
+    <button class="mt-10 bg-[#001524] text-white px-6 py-3 rounded-md hover:bg-[#dcc3a3] transition transition duration-1000">
+      Instagram
+    </button>
+  </section>
+  
+  
+
+  <!-- Reviews Section -->
+  <section id="reviews" class="bg-gray-50 px-8 py-16">
+    <h2 class="text-3xl font-semibold text-center mb-10">What Our Customers Say</h2>
+    <div class="space-y-6 max-w-3xl mx-auto">
+      <div class="bg-white p-6 rounded shadow">
+        <p class="mb-2">"Absolutely love the moisturizer! My skin has never felt better."</p>
+        <strong>- Sarah K.</strong>
+      </div>
+      <div class="bg-white p-6 rounded shadow">
+        <p class="mb-2">"Fast shipping and great quality products. Highly recommend!"</p>
+        <strong>- James T.</strong>
+      </div>
+    </div>
+  </section>
+
+  <!-- Newsletter Section -->
+  <section id="newsletter" class="bg-[#e6dcdb] px-8 py-16">
+    <h2 class="text-3xl font-semibold text-center mb-6">Subscribe to Our Newsletter</h2>
+    <p class="text-center mb-8 text-lg">Get the latest skincare tips and exclusive offers directly in your inbox.</p>
+    <div class="max-w-lg mx-auto">
+      <form class="flex flex-col sm:flex-row items-center justify-center gap-4" onsubmit="event.preventDefault(); alert('Thank you for subscribing!');">
+        <input type="email" placeholder="Enter your email" class="w-full sm:w-80 p-4 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-pink-500" required />
+        <button type="submit" class="bg-[#001524] text-white px-6 py-3 rounded-md hover:bg-[#dcc3a3] transition transition duration-1000">Subscribe</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="px-8 py-16">
+    <h2 class="text-3xl font-semibold text-center mb-10">Contact Us</h2>
+    <form class="max-w-xl mx-auto space-y-4" onsubmit="event.preventDefault(); alert('Your message has been sent!');">
+      <input type="text" placeholder="Your Name" class="w-full p-3 border rounded" required />
+      <input type="email" placeholder="Your Email" class="w-full p-3 border rounded" required />
+      <textarea placeholder="Your Message" class="w-full p-3 border rounded h-32" required></textarea>
+      <button type="submit" class="bg-[#001524] text-white px-6 py-3 rounded hover:bg-[#dcc3a3] transition transition duration-1000">Send Message</button>
+    </form>
+  </section>
+
+  <!--back to top-->
+<button id="backToTopBtn"
+class="hidden fixed bottom-6 right-6 bg-[#001524] text-white p-3 rounded-full shadow-lg hover:bg-[#dcc3a3] transition transition duration-1000">
+↑
+</button>
+
+ <!-- Footer -->
+ <footer class="bg-[#e6dcdb] text-[#001524] px-8 py-12">
+  <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-8">
+    <!-- Logo -->
+    <div>
+      <img src="assets/title icon.svg" alt="Orah Skincare Logo" class="mb-4 w-32">
+    </div>
+
+    <!-- Quick Links -->
+    <div>
+      <h3 class="font-semibold mb-4">Quick Links</h3>
+      <ul class="space-y-2 text-sm">
+        <li><a href="index.html" class="hover:text-[#dcc3a3]">Home</a></li>
+        <li><a href="products.html" class="hover:text-[#dcc3a3]">Products</a></li>
+        <li><a href="#reviews" class="hover:text-[#dcc3a3]">Reviews</a></li>
+        <li><a href="#contact" class="hover:text-[#dcc3a3]">Contact</a></li>
+      </ul>
+    </div>
+
+    <!-- Customer Service -->
+    <div>
+      <h3 class="font-semibold mb-4">Customer Service</h3>
+      <ul class="space-y-2 text-sm">
+        <li><a href="#" class="hover:text-[#dcc3a3]">Shipping & Returns</a></li>
+        <li><a href="#" class="hover:text-[#dcc3a3]">FAQ</a></li>
+        <li><a href="#" class="hover:text-[#dcc3a3]">Privacy Policy</a></li>
+        <li><a href="#" class="hover:text-[#dcc3a3]">Terms of Service</a></li>
+      </ul>
+    </div>
+
+    <!-- Social Media -->
+    <div>
+      <h3 class="font-semibold mb-4">Follow Us</h3>
+      <div class="flex space-x-4 mt-2">
+        <img src="assets/instagram-svg.svg" alt="Instagram" class="w-6 h-6" />
+        <img src="assets/facebook-svg.svg" alt="Facebook" class="w-6 h-6" />
+        <img src="assets/twitter-svg.svg" alt="Twitter" class="w-6 h-6" />
+      </div>
+    </div>
+  </div>
+
+  <div class="mt-12 border-t border-gray-200 pt-6 text-center text-sm text-gray-600">
+    &copy; 2025 Orah Skincare. All rights reserved.
+  </div>
+</footer>
+    <!-- Script -->
+  <script src="script.js"></script>
+  
+</body>
+
+</html>

@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Orah Skincare - Cart</title>
+  <link rel="icon" type="image/x-icon" href="assets/title icon.svg">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body class="bg-white text-gray-900 font-[Poppins]">
+
+  <!-- Header -->
+  <header class="p-4 border-b flex justify-between items-center">
+    <nav class="hidden md:flex items-center gap-6 text-sm">
+      <ul class="flex gap-6">
+        <li><a href="index.html" class="hover:text-[#dcc3a3]">Home</a></li>
+      </ul>
+    </nav>
+
+    <div class="text-lg font-bold text-[#001524]"><a href="index.html">Orah Skincare</a></div>
+
+    <div>
+      <ul class="flex gap-6">
+        <li><a href="products.html" class="hover:text-[#dcc3a3]">Continue Shopping</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- Main Cart Section -->
+  <main class="max-w-6xl mx-auto px-4 md:px-8 py-12">
+    <div class="text-center mb-8">
+      <h1 class="text-2xl md:text-3xl font-bold">Cart</h1>
+      <p class="text-sm text-gray-500">Purchase one more item from off-sale products and receive free shipping!*</p>
+    </div>
+
+    <div class="overflow-x-auto">
+      <table class="w-full text-left border-t border-b">
+        <thead class="text-xs md:text-sm text-gray-500 uppercase border-b">
+          <tr>
+            <th class="py-3">Cart</th>
+            <th class="py-3">Price</th>
+            <th class="py-3">Quantity</th>
+            <th class="py-3">Subtotal</th>
+          </tr>
+        </thead>
+        <tbody id="cart-items" class="text-sm md:text-base">
+          <!-- Example item -->
+          <tr class="border-b">
+            <td class="py-4 flex items-center gap-4">
+              <img src="assets/moisturizer.jpg" alt="Product" class="w-16 h-16 object-cover rounded-md" />
+              <div>
+                <p class="font-medium">Reverence Aromatique Hand Balm</p>
+                <p class="text-sm text-gray-500">75 ml</p>
+              </div>
+            </td>
+            <td class="py-4">$25</td>
+            <td class="py-4">
+              <select class="border border-gray-300 rounded px-2 py-1">
+                <option>1</option>
+                <option>2</option>
+                <option>3</option>
+              </select>
+            </td>
+            <td class="py-4">$25</td>
+          </tr>
+          <!-- Additional JS-populated rows go here -->
+        </tbody>
+      </table>
+    </div>
+
+    <div class="text-right mt-8 border-t pt-6 border-dashed">
+      <p class="text-lg font-semibold">Total: $<span id="cart-total">25.00</span></p>
+      <p class="text-sm text-gray-400 mb-4">Shipping fee will be calculated at the time of purchase</p>
+      <button class="px-8 py-3 bg-black text-white font-semibold rounded hover:bg-gray-700 transition">Checkout</button>
+    </div>
+  </main>
+
+  <!-- Footer -->
+ <footer class="bg-[#e6dcdb] text-[#001524] px-8 py-12">
+    <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-8">
+      <!-- Logo -->
+      <div>
+        <img src="assets/title icon.svg" alt="Orah Skincare Logo" class="mb-4 w-32">
+      </div>
+  
+      <!-- Quick Links -->
+      <div>
+        <h3 class="font-semibold mb-4">Quick Links</h3>
+        <ul class="space-y-2 text-sm">
+          <li><a href="index.html" class="hover:text-[#dcc3a3]">Home</a></li>
+          <li><a href="products.html" class="hover:text-[#dcc3a3]">Products</a></li>
+          <li><a href="#reviews" class="hover:text-[#dcc3a3]">Reviews</a></li>
+          <li><a href="#contact" class="hover:text-[#dcc3a3]">Contact</a></li>
+        </ul>
+      </div>
+  
+      <!-- Customer Service -->
+      <div>
+        <h3 class="font-semibold mb-4">Customer Service</h3>
+        <ul class="space-y-2 text-sm">
+          <li><a href="#" class="hover:text-[#dcc3a3]">Shipping & Returns</a></li>
+          <li><a href="#" class="hover:text-[#dcc3a3]">FAQ</a></li>
+          <li><a href="#" class="hover:text-[#dcc3a3]">Privacy Policy</a></li>
+          <li><a href="#" class="hover:text-[#dcc3a3]">Terms of Service</a></li>
+        </ul>
+      </div>
+  
+      <!-- Social Media -->
+      <div>
+        <h3 class="font-semibold mb-4">Follow Us</h3>
+        <div class="flex space-x-4 mt-2">
+          <img src="assets/instagram-svg.svg" alt="Instagram" class="w-6 h-6" />
+          <img src="assets/facebook-svg.svg" alt="Facebook" class="w-6 h-6" />
+          <img src="assets/twitter-svg.svg" alt="Twitter" class="w-6 h-6" />
+        </div>
+      </div>
+    </div>
+  
+    <div class="mt-12 border-t border-gray-200 pt-6 text-center text-sm text-gray-600">
+      &copy; 2025 Orah Skincare. All rights reserved.
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
